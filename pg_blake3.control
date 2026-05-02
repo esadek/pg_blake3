@@ -1,0 +1,6 @@
+comment = 'pg_blake3: BLAKE3 hashing for PostgreSQL'
+default_version = '@CARGO_VERSION@'
+module_pathname = 'pg_blake3'
+relocatable = false
+superuser = true
+trusted = false

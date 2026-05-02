@@ -1,0 +1,6 @@
+SELECT blake3('foobarbaz');
+                              blake3                              
+------------------------------------------------------------------
+ c09afee0c9f361fb61e5ff28a7739893de766fb470c5fa82b4e5e31de27fbad4
+(1 row)
+
